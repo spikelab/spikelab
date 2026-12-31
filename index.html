@@ -87,8 +87,9 @@
             z-index: 10;
             max-width: 1400px;
             margin: 0 auto;
-            padding: 0 3rem;
-            height: 100vh;
+            padding: 0 3rem 2rem;
+            min-height: 100vh;
+            overflow: clip; /* the rotating blob must not change the page height */
             display: flex;
             flex-direction: column;
         }
@@ -430,8 +431,8 @@
                     </p>
 
                     <div class="cta-section">
-                        <a href="mailto:fsm+web@spikelab.org" class="cta-button cta-primary">Reach Out</a>
-                        <a href="https://spikelab.substack.com" target="_blank" class="cta-button cta-secondary">Read on Substack</a>
+                        <a href="https://spikelab.substack.com" target="_blank" class="cta-button cta-primary">Read on Substack</a>
+                        <a href="https://www.linkedin.com/in/spikemorelli/" target="_blank" class="cta-button cta-secondary">Find me on LinkedIn</a>
                     </div>
                 </div>
             </div>
@@ -447,7 +448,7 @@
     </div>
 
     <!-- Copyright positioned within the curve -->
-    <div class="copyright-text">© 2025 SpikeLab</div>
+    <div class="copyright-text">© 2027 SpikeLab</div>
 
 </body>
 </html>
